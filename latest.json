@@ -1,9 +1,9 @@
 {
- "v": "20261220.3",
+ "v": "20261220.4",
  "date": "2026-12-20",
- "notes": "• 3D ko‘rinishda «🤖 Aqlli tizim (GROWAY)» qatori: LITE / PRO / MAX tariflari alohida tugmalar\n• LITE: 4 motor va qo‘lda boshqaruv pulti\n• PRO: 8 motor, havo va tuproq datchiklari (har 5 sotixga 1 tadan), kontroller + UPS + GSM, sug‘orish nasosi; ventilyatorlar aylanadi, tomchilatib sug‘orishda suv oqimi ko‘rinadi\n• MAX: PRO + issiqlik pardasi motorlari, IP kameralar, meteostansiya, planshet (HMI), AI kontroller\n• Yangilanish bo‘limidagi xabarlar endi to‘g‘ri chiqadi, joylash nomlari aniqroq yoziladi",
- "file": "p-20261220.3.bin",
- "size": 270662,
- "nonce": "7f7de5bc9fa8e4ac4b50b10b262a6c56",
- "mac": "3859cd81e902a16f6518c4ce117746341af0e79c56a3c70c17bb976dd352e196"
+ "notes": "• YANGI (sinov): «👷 Usta» roli — usta saytda o‘z obyektlarini ko‘radi, bosqich hisobotini yuboradi (kamida 2 rasm, GPS, izoh)\n• Admin panel → «👷 Ustalar»: modulni yoqish/o‘chirish, obyektga usta va umumiy haq biriktirish, rasmlarni ko‘rib tasdiqlash/qaytarish, oylik hisobot, bosqichlarni tahrirlash\n• Haq: umumiy summa × bosqich foizi farqi (masalan 10 mln, 30% → 3 mln), admin tasdiqlagach yoziladi\n• Telegram: usta hisobot yuborsa adminga, tasdiq/qaytarishda ustaga xabar\n• Modul boshida O‘CHIQ — sinash uchun «👷 Ustalar» bo‘limida yoqing",
+ "file": "p-20261220.4.bin",
+ "size": 283166,
+ "nonce": "da2ad3648c2d44411145bb761202dfc9",
+ "mac": "710e3a8d38a020ed7e0c1eb7483cbe788b1350422d027cf4f3bcce05dd35f22a"
 }
