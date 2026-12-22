@@ -1,9 +1,9 @@
 {
- "v": "20261222.1",
+ "v": "20261222.2",
  "date": "2026-12-22",
- "notes": "• YANGI ROLLAR: 📦 Omborchi, 💰 Buxgalteriya, 🔧 Muhandis («👥 Xodimlar» da huquq sifatida belgilanadi)\n• Omborchi: detallar jo‘natilishini belgilaydi (yuk xati rasmi, mashina raqami), ombor qoldig‘i, usta birinchi bosqichini tasdiqlaydi\n• Buxgalteriya: shartnoma summasi va fayli (PDF/rasm), mijoz to‘lovlari va qoldiq, usta haqlari to‘lovi va qarzi, sotuvlar; Excel (CSV) yuklab olish\n• Muhandis: hisoblagich, chertej, 3D va detal miqdorlari (narxlarsiz), loyihalar holati, obyektga usta biriktirish, usta hisobotini texnik tekshirish\n• Admin panel: usta hisobotida muhandis/omborchi tekshiruvi belgilari; loyihada «📄 Shartnoma»; sotuvchi o‘z sotuvining shartnomasini ko‘radi\n• Drive ruxsati bo‘lmasa ustaga tushunarli xabar, adminga Telegram va «Ustalar» bo‘limida ogohlantirish",
- "file": "p-20261222.1.bin",
- "size": 302702,
- "nonce": "8b169db8377915ee86c832bf964e2972",
- "mac": "cb62eade5a2db1c74a11a51a6c940d8ccbb7d78b5905b5f2599f96a7ed43ddd2"
+ "notes": "• Qotishlar kamaytirildi: sahifani aylantirish va 3D/xarita bilan ishlash paytida fon animatsiyasi vaqtincha to‘xtaydi\n• SINOV: «💧 Glass» tugmasi (sarlavhada) — iOS Liquid Glass uslubidagi dizayn, ikonka animatsiyalari; har bir qurilmada alohida yoqiladi/o‘chiriladi, standart holatda o‘chiq\n• Tugma va bo‘lim sarlavhalaridagi ikonkalar bosish va sichqoncha ustiga kelganda jonlanadi",
+ "file": "p-20261222.2.bin",
+ "size": 306181,
+ "nonce": "5cccbe08ccc2513e2513b76ee8d56f2d",
+ "mac": "7834bd1c230123b0f3b463aaace1706948221714d90e211f6adfac691d1ec141"
 }
