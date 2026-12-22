@@ -1,9 +1,9 @@
 {
- "v": "20261220.4",
- "date": "2026-12-20",
- "notes": "• YANGI (sinov): «👷 Usta» roli — usta saytda o‘z obyektlarini ko‘radi, bosqich hisobotini yuboradi (kamida 2 rasm, GPS, izoh)\n• Admin panel → «👷 Ustalar»: modulni yoqish/o‘chirish, obyektga usta va umumiy haq biriktirish, rasmlarni ko‘rib tasdiqlash/qaytarish, oylik hisobot, bosqichlarni tahrirlash\n• Haq: umumiy summa × bosqich foizi farqi (masalan 10 mln, 30% → 3 mln), admin tasdiqlagach yoziladi\n• Telegram: usta hisobot yuborsa adminga, tasdiq/qaytarishda ustaga xabar\n• Modul boshida O‘CHIQ — sinash uchun «👷 Ustalar» bo‘limida yoqing",
- "file": "p-20261220.4.bin",
- "size": 283166,
- "nonce": "da2ad3648c2d44411145bb761202dfc9",
- "mac": "710e3a8d38a020ed7e0c1eb7483cbe788b1350422d027cf4f3bcce05dd35f22a"
+ "v": "20261222.1",
+ "date": "2026-12-22",
+ "notes": "• YANGI ROLLAR: 📦 Omborchi, 💰 Buxgalteriya, 🔧 Muhandis («👥 Xodimlar» da huquq sifatida belgilanadi)\n• Omborchi: detallar jo‘natilishini belgilaydi (yuk xati rasmi, mashina raqami), ombor qoldig‘i, usta birinchi bosqichini tasdiqlaydi\n• Buxgalteriya: shartnoma summasi va fayli (PDF/rasm), mijoz to‘lovlari va qoldiq, usta haqlari to‘lovi va qarzi, sotuvlar; Excel (CSV) yuklab olish\n• Muhandis: hisoblagich, chertej, 3D va detal miqdorlari (narxlarsiz), loyihalar holati, obyektga usta biriktirish, usta hisobotini texnik tekshirish\n• Admin panel: usta hisobotida muhandis/omborchi tekshiruvi belgilari; loyihada «📄 Shartnoma»; sotuvchi o‘z sotuvining shartnomasini ko‘radi\n• Drive ruxsati bo‘lmasa ustaga tushunarli xabar, adminga Telegram va «Ustalar» bo‘limida ogohlantirish",
+ "file": "p-20261222.1.bin",
+ "size": 302702,
+ "nonce": "8b169db8377915ee86c832bf964e2972",
+ "mac": "cb62eade5a2db1c74a11a51a6c940d8ccbb7d78b5905b5f2599f96a7ed43ddd2"
 }
