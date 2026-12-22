@@ -1,9 +1,9 @@
 {
- "v": "20261222.3",
+ "v": "20261222.4",
  "date": "2026-12-22",
  "notes": "• Detalizatsiya endi yopiq holda turadi, kerak bo‘lsa bosib ochiladi\n• 3D: hamma tugmalar oynaning ichida, pastdagi ixcham panelda: Ko‘rinish, Ekin, Ochish, Muhit, Aqlli, Joylash, Yana\n• To‘liq ekranda ham tugmalar ishlaydi, iPhone’da ham to‘liq ekran ochiladi; 👁 tugmasi hamma tugmani yashiradi\n• Telefonda teplitsa ekranga to‘liq sig‘adi, masshtab va Parol/Chiqish tugmalari 3D ustini to‘smaydi",
- "file": "p-20261222.3.bin",
- "size": 315119,
- "nonce": "9e708e0487911b37e24ae69468e9d19a",
- "mac": "baf92f65395435486d7124b873936cc838c1901723adbbe387f5e08436432534"
+ "file": "p-20261222.4.bin",
+ "size": 315115,
+ "nonce": "2d255fbb0e30c8852324291f01ea0a8a",
+ "mac": "c7e5642639537d4a65a2ea9d0f6f657175b2a9c95a4e211969d16927b4c8dcc0"
 }
