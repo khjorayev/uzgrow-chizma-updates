@@ -1,9 +1,9 @@
 {
- "v": "20261222.2",
+ "v": "20261222.3",
  "date": "2026-12-22",
- "notes": "• Qotishlar kamaytirildi: sahifani aylantirish va 3D/xarita bilan ishlash paytida fon animatsiyasi vaqtincha to‘xtaydi\n• SINOV: «💧 Glass» tugmasi (sarlavhada) — iOS Liquid Glass uslubidagi dizayn, ikonka animatsiyalari; har bir qurilmada alohida yoqiladi/o‘chiriladi, standart holatda o‘chiq\n• Tugma va bo‘lim sarlavhalaridagi ikonkalar bosish va sichqoncha ustiga kelganda jonlanadi",
- "file": "p-20261222.2.bin",
- "size": 306181,
- "nonce": "5cccbe08ccc2513e2513b76ee8d56f2d",
- "mac": "7834bd1c230123b0f3b463aaace1706948221714d90e211f6adfac691d1ec141"
+ "notes": "• Detalizatsiya endi yopiq holda turadi, kerak bo‘lsa bosib ochiladi\n• 3D: hamma tugmalar oynaning ichida, pastdagi ixcham panelda: Ko‘rinish, Ekin, Ochish, Muhit, Aqlli, Joylash, Yana\n• To‘liq ekranda ham tugmalar ishlaydi, iPhone’da ham to‘liq ekran ochiladi; 👁 tugmasi hamma tugmani yashiradi\n• Telefonda teplitsa ekranga to‘liq sig‘adi, masshtab va Parol/Chiqish tugmalari 3D ustini to‘smaydi",
+ "file": "p-20261222.3.bin",
+ "size": 315119,
+ "nonce": "9e708e0487911b37e24ae69468e9d19a",
+ "mac": "baf92f65395435486d7124b873936cc838c1901723adbbe387f5e08436432534"
 }
