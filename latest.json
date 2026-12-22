@@ -1,9 +1,9 @@
 {
- "v": "20261222.5",
+ "v": "20261222.6",
  "date": "2026-12-22",
- "notes": "• Ikki xodim bir vaqtda saqlasa ham hech kimning yozuvi yo‘qolmaydi: navbat bilan yoziladi va faqat o‘zgargan teplitsa yangilanadi\n• Eski oynadan himoya: teplitsani boshqa xodim o‘zgartirgan bo‘lsa, ogohlantiradi va hech narsani bosib ketmaydi; ombor jo‘natgan miqdor saqlanib qoladi\n• Internet uzilsa so‘rov o‘zi qayta yuboriladi, sotuv, to‘lov va jo‘natish ikki marta yozilmaydi\n• Narxlar varag‘i himoyalandi, telefon va kadastr raqamlari songa yoki vaqtga aylanib ketmaydi\n• Kunlik zaxira: oxirgi 30 kun, admin panel → 🔄 Yangilanish → 🗄 Kunlik zaxira\n• Jadvaldan yozuvlar kamaysa Telegram’ga ogohlantirish keladi",
- "file": "p-20261222.5.bin",
- "size": 322076,
- "nonce": "5daf21ae359aa2e3c1d3bd57a446037c",
- "mac": "81b9da077d50509b769c9c284a03f1e3db89900dd1dae88a200adfd13e562b81"
+ "notes": "• 🧰 Detal sotuvi (sinov): Exceldagi 104 ta detal, galochka va miqdor, narx teplitsadan alohida hisoblanadi\n• Mijozning ism-familiyasi va telefoni yetarli, shartnoma va admin tasdig‘i yo‘q\n• Buxgalteriya: 🧰 Detal sotuvi → 🧾 Nakladnoy berish, chop etish yoki PDF\n• Admin panel → 🧰 Detallar: kim qaysi detalni sotgani, narxlar, rekvizitlar, sotuvchilarga ochish / yopish\n• Omborchi va muhandisda kasr miqdor to‘g‘ri ko‘rinadi (36,5)",
+ "file": "p-20261222.6.bin",
+ "size": 339943,
+ "nonce": "42fa2e7fbe9c58f7270584a70aa72528",
+ "mac": "d022a16d439b611484dff8dc98301690ec59f4553950f34571ef350f3afffeb6"
 }
