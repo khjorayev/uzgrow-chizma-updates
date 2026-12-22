@@ -1,9 +1,9 @@
 {
- "v": "20261222.4",
+ "v": "20261222.5",
  "date": "2026-12-22",
- "notes": "• Detalizatsiya endi yopiq holda turadi, kerak bo‘lsa bosib ochiladi\n• 3D: hamma tugmalar oynaning ichida, pastdagi ixcham panelda: Ko‘rinish, Ekin, Ochish, Muhit, Aqlli, Joylash, Yana\n• To‘liq ekranda ham tugmalar ishlaydi, iPhone’da ham to‘liq ekran ochiladi; 👁 tugmasi hamma tugmani yashiradi\n• Telefonda teplitsa ekranga to‘liq sig‘adi, masshtab va Parol/Chiqish tugmalari 3D ustini to‘smaydi",
- "file": "p-20261222.4.bin",
- "size": 315115,
- "nonce": "2d255fbb0e30c8852324291f01ea0a8a",
- "mac": "c7e5642639537d4a65a2ea9d0f6f657175b2a9c95a4e211969d16927b4c8dcc0"
+ "notes": "• Ikki xodim bir vaqtda saqlasa ham hech kimning yozuvi yo‘qolmaydi: navbat bilan yoziladi va faqat o‘zgargan teplitsa yangilanadi\n• Eski oynadan himoya: teplitsani boshqa xodim o‘zgartirgan bo‘lsa, ogohlantiradi va hech narsani bosib ketmaydi; ombor jo‘natgan miqdor saqlanib qoladi\n• Internet uzilsa so‘rov o‘zi qayta yuboriladi, sotuv, to‘lov va jo‘natish ikki marta yozilmaydi\n• Narxlar varag‘i himoyalandi, telefon va kadastr raqamlari songa yoki vaqtga aylanib ketmaydi\n• Kunlik zaxira: oxirgi 30 kun, admin panel → 🔄 Yangilanish → 🗄 Kunlik zaxira\n• Jadvaldan yozuvlar kamaysa Telegram’ga ogohlantirish keladi",
+ "file": "p-20261222.5.bin",
+ "size": 322076,
+ "nonce": "5daf21ae359aa2e3c1d3bd57a446037c",
+ "mac": "81b9da077d50509b769c9c284a03f1e3db89900dd1dae88a200adfd13e562b81"
 }
