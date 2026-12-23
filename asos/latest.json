@@ -1,9 +1,9 @@
 {
- "v": "20261223.3",
+ "v": "20261223.4",
  "date": "2026-12-23",
- "notes": "Muqova rasmlari loyiha bilan birga saqlanadi.\nNarxlar bo‘limiga 6 ta yangi detal qo‘shildi: duga pin, mamuriy xomut, T-xomut 25, X-upor xomut, plastik zajim 32, 0,05 mm plyonka.",
- "file": "k-20261223.3.bin",
- "size": 34436,
- "nonce": "490441ad0d4caf52255b48f2b86b929f",
- "mac": "94d51410c637c2ec0e752847780f80a9f58a6611b782dda1f00206c4783f48d7"
+ "notes": "Orasi birlashgan 2–3 qavatli teplitsalar uchun qo‘shimcha detallar alohida hisoblanadi.\nNarxlar bo‘limiga yangi detal qo‘shildi: U-bolt 50.",
+ "file": "k-20261223.4.bin",
+ "size": 34455,
+ "nonce": "cf52c471b122f8d22f79605fd664af0b",
+ "mac": "0d766037af606b4f89cb10435c5cb0eb66a51902c4ffb5147e90df82fc43ba83"
 }
