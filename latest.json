@@ -1,9 +1,9 @@
 {
- "v": "20261223.1",
+ "v": "20261223.2",
  "date": "2026-12-23",
- "notes": "Rollar o‘rtasidagi zidliklar tuzatildi.\n1) Yangi bo‘lim: 🔧 Muhandislar. Har bir obyektga bitta muhandis biriktiriladi, u faqat o‘z obyektini ko‘radi va tasdiqlaydi. O‘RNATGANDAN KEYIN BIRINCHI ISH: obyektlarni muhandislarga biriktiring, aks holda muhandis ro‘yxati bo‘sh turadi.\n2) Omborchi faqat tasdiqlangan sotuvga jo‘natadi. Sotuv qayta yuborilsa, jo‘natilgan miqdor saqlanadi.\n3) To‘lovi yoki jo‘natmasi bor teplitsa o‘chirilmaydi, arxivlanadi.\n4) Tasdiqdan keyin reja o‘zgarsa, sotuv qayta tasdiqlanadi.\n5) Usta haqi muhandis tasdig‘idan keyin yoziladi (shoshilinchda admin sabab yozadi).\n6) Muhandisga narx va ustama umuman yuborilmaydi, chop etilgan varaqlarda ham chiqmaydi.\n7) Bitta loginga bitta rol. Takror to‘lov, ortiqcha usta haqi va takror telefon raqamida ogohlantirish.",
- "file": "p-20261223.1.bin",
- "size": 348056,
- "nonce": "b061588b9ad60cd1110ab121e9aacbcb",
- "mac": "9acbb9703d01b2cf7e5c8cb52a22874e7db80b774a9d84cab7593c4e7572f233"
+ "notes": "📊 Xotira bo‘limi: Google Sheets va Drive necha foiz to‘lgani ko‘rinadi, 70% dan oshsa Telegramga xabar keladi.\n📦 Bitgan teplitsalar alohida «UzGrow arxiv» fayliga ko‘chiriladi: avval zaxira, keyin nusxa asli bilan solishtiriladi, faqat mos kelsa ishchi fayldan olinadi. Istalgan teplitsani bir bosishda qaytarish mumkin.\n⬇ Arxivni Excel qilib yuklab olish, rasmlarni bitta papkaga yig‘ish. Eski «Tarix» yozuvlari ham endi o‘chmaydi, arxivga o‘tadi.\n🔧 Muhandislarga obyekt biriktirish («Muhandislar» bo‘limi), bitta loginda bitta asosiy rol, narx yoki reja o‘zgarsa qayta tasdiqlash (20261223.1).",
+ "file": "p-20261223.2.bin",
+ "size": 356054,
+ "nonce": "d45359a0ed82ca0e43ac2c13360121ad",
+ "mac": "4940e514cd3e6036c2ec684e049c4d8b1ecba63c393e1a5e18841e8da312c4f1"
 }
