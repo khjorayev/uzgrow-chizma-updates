@@ -1,9 +1,9 @@
 {
- "v": "20261223.1",
+ "v": "20261223.2",
  "date": "2026-12-23",
- "notes": "Birinchi versiya: login, narxlar, loyihalar, mijoz havolalari, eski jadvaldan ko‘chirish, kunlik zaxira.",
- "file": "k-20261223.1.bin",
- "size": 31771,
- "nonce": "9b8810e03dc20933a6f7f11a9db54e6e",
- "mac": "33e7bb4fa1fa5a675c6c2ba644418c18412017e7a0b7bd3b83c67d5f7d76f9c9"
+ "notes": "📋 Admin panel → Loyihalar: teplitsa ustiga bossangiz, qaysi detaldan qancha yetishmayotgani ochiladi.\nLoyiha yoki ro‘yxat bo‘yicha jami yetishmayotgan detallar, Excel’ga nusxa olish tugmasi bilan.",
+ "file": "k-20261223.2.bin",
+ "size": 33766,
+ "nonce": "89bd5cde5ea5d3a2196218a843dbf238",
+ "mac": "2bab5e7c4ac4aab0c2e1789c117a5b3347b95d97d2a4af48f680957242a3ef3a"
 }
