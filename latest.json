@@ -1,9 +1,9 @@
 {
- "v": "20261223.2",
+ "v": "20261223.3",
  "date": "2026-12-23",
- "notes": "📊 Xotira bo‘limi: Google Sheets va Drive necha foiz to‘lgani ko‘rinadi, 70% dan oshsa Telegramga xabar keladi.\n📦 Bitgan teplitsalar alohida «UzGrow arxiv» fayliga ko‘chiriladi: avval zaxira, keyin nusxa asli bilan solishtiriladi, faqat mos kelsa ishchi fayldan olinadi. Istalgan teplitsani bir bosishda qaytarish mumkin.\n⬇ Arxivni Excel qilib yuklab olish, rasmlarni bitta papkaga yig‘ish. Eski «Tarix» yozuvlari ham endi o‘chmaydi, arxivga o‘tadi.\n🔧 Muhandislarga obyekt biriktirish («Muhandislar» bo‘limi), bitta loginda bitta asosiy rol, narx yoki reja o‘zgarsa qayta tasdiqlash (20261223.1).",
- "file": "p-20261223.2.bin",
- "size": 356054,
- "nonce": "d45359a0ed82ca0e43ac2c13360121ad",
- "mac": "4940e514cd3e6036c2ec684e049c4d8b1ecba63c393e1a5e18841e8da312c4f1"
+ "notes": "🔗 To‘liq huquqli login yana mijozga 3D havola yarata oladi (20261223.1 dagi kamchilik tuzatildi).\n📊 Xotira bo‘limi: Google Sheets va Drive necha foiz to‘lgani ko‘rinadi, 70% dan oshsa Telegramga xabar keladi.\n📦 Bitgan teplitsalar alohida «UzGrow arxiv» fayliga ko‘chiriladi: avval zaxira, keyin nusxa asli bilan solishtiriladi, faqat mos kelsa ishchi fayldan olinadi. Istalgan teplitsani bir bosishda qaytarish mumkin.\n⬇ Arxivni Excel qilib yuklab olish, rasmlarni bitta papkaga yig‘ish. Eski «Tarix» yozuvlari ham endi o‘chmaydi, arxivga o‘tadi.\n🔧 Muhandislarga obyekt biriktirish («Muhandislar» bo‘limi), bitta loginda bitta asosiy rol, narx yoki reja o‘zgarsa qayta tasdiqlash (20261223.1).",
+ "file": "p-20261223.3.bin",
+ "size": 356056,
+ "nonce": "5ae7b11ec13b297d59ce4339b768c0ea",
+ "mac": "902030090f8be2fb5f6eded7b74c7da417736fa72a8dd50409fce18de0e74a94"
 }
