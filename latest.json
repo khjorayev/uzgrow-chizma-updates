@@ -1,9 +1,9 @@
 {
- "v": "20261222.6",
- "date": "2026-12-22",
- "notes": "• 🧰 Detal sotuvi (sinov): Exceldagi 104 ta detal, galochka va miqdor, narx teplitsadan alohida hisoblanadi\n• Mijozning ism-familiyasi va telefoni yetarli, shartnoma va admin tasdig‘i yo‘q\n• Buxgalteriya: 🧰 Detal sotuvi → 🧾 Nakladnoy berish, chop etish yoki PDF\n• Admin panel → 🧰 Detallar: kim qaysi detalni sotgani, narxlar, rekvizitlar, sotuvchilarga ochish / yopish\n• Omborchi va muhandisda kasr miqdor to‘g‘ri ko‘rinadi (36,5)",
- "file": "p-20261222.6.bin",
- "size": 339943,
- "nonce": "42fa2e7fbe9c58f7270584a70aa72528",
- "mac": "d022a16d439b611484dff8dc98301690ec59f4553950f34571ef350f3afffeb6"
+ "v": "20261223.1",
+ "date": "2026-12-23",
+ "notes": "Rollar o‘rtasidagi zidliklar tuzatildi.\n1) Yangi bo‘lim: 🔧 Muhandislar. Har bir obyektga bitta muhandis biriktiriladi, u faqat o‘z obyektini ko‘radi va tasdiqlaydi. O‘RNATGANDAN KEYIN BIRINCHI ISH: obyektlarni muhandislarga biriktiring, aks holda muhandis ro‘yxati bo‘sh turadi.\n2) Omborchi faqat tasdiqlangan sotuvga jo‘natadi. Sotuv qayta yuborilsa, jo‘natilgan miqdor saqlanadi.\n3) To‘lovi yoki jo‘natmasi bor teplitsa o‘chirilmaydi, arxivlanadi.\n4) Tasdiqdan keyin reja o‘zgarsa, sotuv qayta tasdiqlanadi.\n5) Usta haqi muhandis tasdig‘idan keyin yoziladi (shoshilinchda admin sabab yozadi).\n6) Muhandisga narx va ustama umuman yuborilmaydi, chop etilgan varaqlarda ham chiqmaydi.\n7) Bitta loginga bitta rol. Takror to‘lov, ortiqcha usta haqi va takror telefon raqamida ogohlantirish.",
+ "file": "p-20261223.1.bin",
+ "size": 348056,
+ "nonce": "b061588b9ad60cd1110ab121e9aacbcb",
+ "mac": "9acbb9703d01b2cf7e5c8cb52a22874e7db80b774a9d84cab7593c4e7572f233"
 }
