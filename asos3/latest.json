@@ -1,9 +1,9 @@
 {
- "v": "20261223.4",
+ "v": "20261224.1",
  "date": "2026-12-24",
  "notes": "UzGrow Chertej 3: birinchi versiya.",
- "file": "k-20261223.4.bin",
- "size": 34546,
- "nonce": "29a540f9797bfa350ca668a3e252095b",
- "mac": "0fa682c732aa7f8a9bbc5fb8e97ecf53f8b503007352523257ac4e7c024f7ee7"
+ "file": "k-20261224.1.bin",
+ "size": 33856,
+ "nonce": "edc1bbfe309bf3d82a4213f05ba4a90f",
+ "mac": "1e6b5ea1e2391a63a69f647d6fad52f0469eabc392727374604020a84d3b84c6"
 }
