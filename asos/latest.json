@@ -1,9 +1,9 @@
 {
- "v": "20261223.4",
- "date": "2026-12-23",
- "notes": "Orasi birlashgan 2–3 qavatli teplitsalar uchun qo‘shimcha detallar alohida hisoblanadi.\nNarxlar bo‘limiga yangi detal qo‘shildi: U-bolt 50.",
- "file": "k-20261223.4.bin",
- "size": 34455,
- "nonce": "cf52c471b122f8d22f79605fd664af0b",
- "mac": "0d766037af606b4f89cb10435c5cb0eb66a51902c4ffb5147e90df82fc43ba83"
+ "v": "20261229.1",
+ "date": "2026-12-29",
+ "notes": "Sotuvchi roli: so‘rov yuborish, admin tekshiruvi, tayyor hujjat va narx qidiruvi.\nYangi detallarning narxlari serverda saqlanadi.",
+ "file": "k-20261229.1.bin",
+ "size": 42722,
+ "nonce": "9b9f9105a60144c916be50ac20467b99",
+ "mac": "b2fc5ee86c639b54a845a0d2364cfbed95901e2a222a498cb410631fc0166b59"
 }
