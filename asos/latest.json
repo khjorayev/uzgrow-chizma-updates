@@ -1,9 +1,9 @@
 {
- "v": "20261229.1",
- "date": "2026-12-29",
- "notes": "Sotuvchi roli: so‘rov yuborish, admin tekshiruvi, tayyor hujjat va narx qidiruvi.\nYangi detallarning narxlari serverda saqlanadi.",
- "file": "k-20261229.1.bin",
- "size": 42722,
- "nonce": "9b9f9105a60144c916be50ac20467b99",
- "mac": "b2fc5ee86c639b54a845a0d2364cfbed95901e2a222a498cb410631fc0166b59"
+ "v": "20261230.1",
+ "date": "2026-12-30",
+ "notes": "Bitta login 2 ta qurilmada ishlaydi, uchinchisiga «Sessiya band» chiqadi.\nXodimlar bo‘limida ochiq qurilmalar va chiqarish tugmasi, tarixda qurilma nomi.\nEskirgan oynadan yozish va o‘chirish to‘xtatiladi.",
+ "file": "k-20261230.1.bin",
+ "size": 45271,
+ "nonce": "a8cf57284273044905c2c9129ce49738",
+ "mac": "51a4b0e687aab85ca2cc27d73fbc7a5da2a1ebd2a828a0d47681850118b707a9"
 }
